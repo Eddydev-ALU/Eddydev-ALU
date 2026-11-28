@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "The only way to learn a new programming language is by writing programs in it."
-> <br>— *Dennis Ritchie*
+> "Deleted code is debugged code."
+> <br>— *Jeff Sickel*
 
-**Did you know?** Ray Tomlinson sent the first networked email in 1971 and picked the @ symbol to separate user and host.
+**Did you know?** Git was created by Linus Torvalds in 2005 after the Linux kernel lost free access to BitKeeper.
 
-<sub>Refreshed automatically on November 27, 2026 (UTC)</sub>
+<sub>Refreshed automatically on November 28, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
