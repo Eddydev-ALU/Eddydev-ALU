@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Deleted code is debugged code."
-> <br>— *Jeff Sickel*
+> "Optimism is an occupational hazard of programming; feedback is the treatment."
+> <br>— *Kent Beck*
 
-**Did you know?** Git was created by Linus Torvalds in 2005 after the Linux kernel lost free access to BitKeeper.
+**Did you know?** The first computer mouse prototype, built by Douglas Engelbart's team in the 1960s, had a wooden shell.
 
-<sub>Refreshed automatically on November 28, 2026 (UTC)</sub>
+<sub>Refreshed automatically on November 29, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
