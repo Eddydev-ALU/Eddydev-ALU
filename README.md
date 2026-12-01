@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "A good programmer is someone who always looks both ways before crossing a one-way street."
-> <br>— *Doug Linder*
+> "Computers are good at following instructions, but not at reading your mind."
+> <br>— *Donald Knuth*
 
-**Did you know?** Unix time counts seconds from January 1, 1970. Signed 32-bit timestamps overflow on January 19, 2038.
+**Did you know?** Ada Lovelace published what is widely regarded as the first algorithm intended for a machine in 1843.
 
-<sub>Refreshed automatically on November 30, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 01, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
