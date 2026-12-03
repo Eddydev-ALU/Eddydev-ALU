@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Computers are good at following instructions, but not at reading your mind."
-> <br>— *Donald Knuth*
+> "Without data, you're just another person with an opinion."
+> <br>— *W. Edwards Deming*
 
-**Did you know?** Ada Lovelace published what is widely regarded as the first algorithm intended for a machine in 1843.
+**Did you know?** symbolics.com, registered on March 15, 1985, is considered the first .com domain.
 
-<sub>Refreshed automatically on December 01, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 03, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
