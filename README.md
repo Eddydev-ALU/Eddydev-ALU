@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Without data, you're just another person with an opinion."
-> <br>— *W. Edwards Deming*
+> "Data is the new oil."
+> <br>— *Clive Humby*
 
-**Did you know?** symbolics.com, registered on March 15, 1985, is considered the first .com domain.
+**Did you know?** Google's search engine was originally called BackRub.
 
-<sub>Refreshed automatically on December 03, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 04, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
