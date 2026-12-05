@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Data is the new oil."
-> <br>— *Clive Humby*
+> "Machine learning is the science of getting computers to act without being explicitly programmed."
+> <br>— *Andrew Ng*
 
-**Did you know?** Google's search engine was originally called BackRub.
+**Did you know?** The Apollo Guidance Computer had roughly 4 KB of erasable memory.
 
-<sub>Refreshed automatically on December 04, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 05, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
