@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Machine learning is the science of getting computers to act without being explicitly programmed."
-> <br>— *Andrew Ng*
+> "Talk is cheap. Show me the code."
+> <br>— *Linus Torvalds*
 
-**Did you know?** The Apollo Guidance Computer had roughly 4 KB of erasable memory.
+**Did you know?** The perceptron, an ancestor of modern neural networks, was introduced by Frank Rosenblatt in 1958.
 
-<sub>Refreshed automatically on December 05, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 06, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
