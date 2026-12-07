@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Talk is cheap. Show me the code."
-> <br>— *Linus Torvalds*
+> "Programs must be written for people to read, and only incidentally for machines to execute."
+> <br>— *Harold Abelson*
 
-**Did you know?** The perceptron, an ancestor of modern neural networks, was introduced by Frank Rosenblatt in 1958.
+**Did you know?** The term "machine learning" is credited to Arthur Samuel, who used it in 1959 for his checkers-playing program at IBM.
 
-<sub>Refreshed automatically on December 06, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 07, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
