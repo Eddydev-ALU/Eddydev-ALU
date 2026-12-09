@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Premature optimization is the root of all evil."
-> <br>— *Donald Knuth*
+> "Simplicity is prerequisite for reliability."
+> <br>— *Edsger W. Dijkstra*
 
-**Did you know?** IBM's Deep Blue defeated world chess champion Garry Kasparov in a match in 1997.
+**Did you know?** The first ARPANET message in 1969 was meant to be "LOGIN" but the system crashed after "LO."
 
-<sub>Refreshed automatically on December 08, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 09, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
