@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Simplicity is prerequisite for reliability."
-> <br>— *Edsger W. Dijkstra*
+> "Make it work, make it right, make it fast."
+> <br>— *Kent Beck*
 
-**Did you know?** The first ARPANET message in 1969 was meant to be "LOGIN" but the system crashed after "LO."
+**Did you know?** The "Hello, World!" program was popularized by the book The C Programming Language by Kernighan and Ritchie.
 
-<sub>Refreshed automatically on December 09, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 10, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
