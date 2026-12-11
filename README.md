@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Make it work, make it right, make it fast."
-> <br>— *Kent Beck*
+> "The best way to predict the future is to invent it."
+> <br>— *Alan Kay*
 
-**Did you know?** The "Hello, World!" program was popularized by the book The C Programming Language by Kernighan and Ritchie.
+**Did you know?** The smiley :-) was proposed on a Carnegie Mellon message board by Scott Fahlman in 1982.
 
-<sub>Refreshed automatically on December 10, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 11, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
