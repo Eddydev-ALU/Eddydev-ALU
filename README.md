@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "First, solve the problem. Then, write the code."
-> <br>— *John Johnson*
+> "Any fool can write code that a computer can understand. Good programmers write code that humans can understand."
+> <br>— *Martin Fowler*
 
-**Did you know?** Bluetooth is named after Harald Bluetooth, a 10th-century Danish king who united tribes.
+**Did you know?** CAPTCHA stands for Completely Automated Public Turing test to tell Computers and Humans Apart.
 
-<sub>Refreshed automatically on December 12, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 13, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
