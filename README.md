@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Everyone knows that debugging is twice as hard as writing a program in the first place."
-> <br>— *Brian Kernighan*
+> "Code is like humor. When you have to explain it, it's bad."
+> <br>— *Cory House*
 
-**Did you know?** Rwanda was one of the first countries where Zipline began delivering blood by drone, starting in 2016.
+**Did you know?** The word "bit", short for binary digit, was popularized by Claude Shannon in 1948 and credited to John Tukey.
 
-<sub>Refreshed automatically on December 14, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 16, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
