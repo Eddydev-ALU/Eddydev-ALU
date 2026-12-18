@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "All models are wrong, but some are useful."
-> <br>— *George Box*
+> "Artificial intelligence is the new electricity."
+> <br>— *Andrew Ng*
 
-**Did you know?** Linus Torvalds announced Linux in 1991 as "just a hobby, won't be big and professional like gnu."
+**Did you know?** Python is named after the comedy group Monty Python, not the snake.
 
-<sub>Refreshed automatically on December 17, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 18, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
