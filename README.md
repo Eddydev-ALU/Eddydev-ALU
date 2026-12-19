@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Artificial intelligence is the new electricity."
-> <br>— *Andrew Ng*
+> "The function of good software is to make the complex appear to be simple."
+> <br>— *Grady Booch*
 
-**Did you know?** Python is named after the comedy group Monty Python, not the snake.
+**Did you know?** In 1947, a moth found in a relay of the Harvard Mark II was taped into the logbook as the "first actual case of bug being found."
 
-<sub>Refreshed automatically on December 18, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 19, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
