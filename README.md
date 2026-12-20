@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "The function of good software is to make the complex appear to be simple."
-> <br>— *Grady Booch*
+> "We can only see a short distance ahead, but we can see plenty there that needs to be done."
+> <br>— *Alan Turing*
 
-**Did you know?** In 1947, a moth found in a relay of the Harvard Mark II was taped into the logbook as the "first actual case of bug being found."
+**Did you know?** The first website, published by Tim Berners-Lee at CERN, went live in 1991.
 
-<sub>Refreshed automatically on December 19, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 20, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
