@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."
-> <br>— *Dan Salomon*
+> "Fix the cause, not the symptom."
+> <br>— *Steve Maguire*
 
-**Did you know?** Ray Tomlinson sent the first networked email in 1971 and picked the @ symbol to separate user and host.
+**Did you know?** Git was created by Linus Torvalds in 2005 after the Linux kernel lost free access to BitKeeper.
 
-<sub>Refreshed automatically on December 21, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 22, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
