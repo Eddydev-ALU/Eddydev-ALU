@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Fix the cause, not the symptom."
-> <br>— *Steve Maguire*
+> "Walking on water and developing software from a specification are easy if both are frozen."
+> <br>— *Edward V. Berard*
 
-**Did you know?** Git was created by Linus Torvalds in 2005 after the Linux kernel lost free access to BitKeeper.
+**Did you know?** The first computer mouse prototype, built by Douglas Engelbart's team in the 1960s, had a wooden shell.
 
-<sub>Refreshed automatically on December 22, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 23, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
