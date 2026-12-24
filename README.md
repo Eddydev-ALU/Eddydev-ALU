@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Walking on water and developing software from a specification are easy if both are frozen."
-> <br>— *Edward V. Berard*
+> "Controlling complexity is the essence of computer programming."
+> <br>— *Brian Kernighan*
 
-**Did you know?** The first computer mouse prototype, built by Douglas Engelbart's team in the 1960s, had a wooden shell.
+**Did you know?** Unix time counts seconds from January 1, 1970. Signed 32-bit timestamps overflow on January 19, 2038.
 
-<sub>Refreshed automatically on December 23, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 24, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
