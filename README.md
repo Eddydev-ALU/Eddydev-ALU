@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Controlling complexity is the essence of computer programming."
-> <br>— *Brian Kernighan*
+> "The only way to learn a new programming language is by writing programs in it."
+> <br>— *Dennis Ritchie*
 
-**Did you know?** Unix time counts seconds from January 1, 1970. Signed 32-bit timestamps overflow on January 19, 2038.
+**Did you know?** Ada Lovelace published what is widely regarded as the first algorithm intended for a machine in 1843.
 
-<sub>Refreshed automatically on December 24, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 25, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
