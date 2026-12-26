@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "The only way to learn a new programming language is by writing programs in it."
-> <br>— *Dennis Ritchie*
+> "Deleted code is debugged code."
+> <br>— *Jeff Sickel*
 
-**Did you know?** Ada Lovelace published what is widely regarded as the first algorithm intended for a machine in 1843.
+**Did you know?** JavaScript was prototyped by Brendan Eich in about ten days in 1995.
 
-<sub>Refreshed automatically on December 25, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 26, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
