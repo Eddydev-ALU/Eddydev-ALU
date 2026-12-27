@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Deleted code is debugged code."
-> <br>— *Jeff Sickel*
+> "Optimism is an occupational hazard of programming; feedback is the treatment."
+> <br>— *Kent Beck*
 
-**Did you know?** JavaScript was prototyped by Brendan Eich in about ten days in 1995.
+**Did you know?** symbolics.com, registered on March 15, 1985, is considered the first .com domain.
 
-<sub>Refreshed automatically on December 26, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 27, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
