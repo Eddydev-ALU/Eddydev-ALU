@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Optimism is an occupational hazard of programming; feedback is the treatment."
-> <br>— *Kent Beck*
+> "A good programmer is someone who always looks both ways before crossing a one-way street."
+> <br>— *Doug Linder*
 
-**Did you know?** symbolics.com, registered on March 15, 1985, is considered the first .com domain.
+**Did you know?** Google's search engine was originally called BackRub.
 
-<sub>Refreshed automatically on December 27, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 28, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
