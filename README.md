@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "A good programmer is someone who always looks both ways before crossing a one-way street."
-> <br>— *Doug Linder*
+> "Computers are good at following instructions, but not at reading your mind."
+> <br>— *Donald Knuth*
 
-**Did you know?** Google's search engine was originally called BackRub.
+**Did you know?** The Apollo Guidance Computer had roughly 4 KB of erasable memory.
 
-<sub>Refreshed automatically on December 28, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 29, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
