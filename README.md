@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Computers are good at following instructions, but not at reading your mind."
-> <br>— *Donald Knuth*
+> "The most dangerous phrase in the language is: we've always done it this way."
+> <br>— *Grace Hopper*
 
-**Did you know?** The Apollo Guidance Computer had roughly 4 KB of erasable memory.
+**Did you know?** The perceptron, an ancestor of modern neural networks, was introduced by Frank Rosenblatt in 1958.
 
-<sub>Refreshed automatically on December 29, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 30, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
