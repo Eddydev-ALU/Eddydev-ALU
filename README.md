@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "The most dangerous phrase in the language is: we've always done it this way."
-> <br>— *Grace Hopper*
+> "Without data, you're just another person with an opinion."
+> <br>— *W. Edwards Deming*
 
-**Did you know?** The perceptron, an ancestor of modern neural networks, was introduced by Frank Rosenblatt in 1958.
+**Did you know?** The term "machine learning" is credited to Arthur Samuel, who used it in 1959 for his checkers-playing program at IBM.
 
-<sub>Refreshed automatically on December 30, 2026 (UTC)</sub>
+<sub>Refreshed automatically on December 31, 2026 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
