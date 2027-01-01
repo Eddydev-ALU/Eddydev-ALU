@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Without data, you're just another person with an opinion."
-> <br>— *W. Edwards Deming*
+> "Data is the new oil."
+> <br>— *Clive Humby*
 
-**Did you know?** The term "machine learning" is credited to Arthur Samuel, who used it in 1959 for his checkers-playing program at IBM.
+**Did you know?** IBM's Deep Blue defeated world chess champion Garry Kasparov in a match in 1997.
 
-<sub>Refreshed automatically on December 31, 2026 (UTC)</sub>
+<sub>Refreshed automatically on January 01, 2027 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
