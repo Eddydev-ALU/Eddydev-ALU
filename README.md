@@ -52,12 +52,12 @@ Building practical, data-driven software, with a focus on machine learning for r
 ## Daily dose
 
 <!--DAILY:START-->
-> "Data is the new oil."
-> <br>— *Clive Humby*
+> "Machine learning is the science of getting computers to act without being explicitly programmed."
+> <br>— *Andrew Ng*
 
-**Did you know?** IBM's Deep Blue defeated world chess champion Garry Kasparov in a match in 1997.
+**Did you know?** The first ARPANET message in 1969 was meant to be "LOGIN" but the system crashed after "LO."
 
-<sub>Refreshed automatically on January 01, 2027 (UTC)</sub>
+<sub>Refreshed automatically on January 02, 2027 (UTC)</sub>
 <!--DAILY:END-->
 
 <br>
